@@ -2,7 +2,7 @@
 
 1. Run SynPC
 
-     ![Untitled 3](https://github.com/user-attachments/assets/1eaa1c4c-ae10-4573-ba56-ebcc15e7c2b0)
+     ![Untitled](https://github.com/user-attachments/assets/795ff03f-8b16-4800-9039-a21f8417c7b2)
 
 2. Input URL/ID/PW and click GET DRONES.
 
