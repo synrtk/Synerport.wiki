@@ -6,7 +6,7 @@
 
 2. Input URL/ID/PW and click GET DRONES.
 
-     ![Untitled 1](https://github.com/user-attachments/assets/76125eff-2445-4465-859d-9b84d92c8a33)
+     ![스크린샷 2024-09-11 173158](https://github.com/user-attachments/assets/6b6c6676-fc81-4d4b-845c-ee5eea01013c)
 
 3. Set TCP Server’s port (default 5760) → Select a drone → Click CONNECT
 
