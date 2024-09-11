@@ -10,7 +10,7 @@
 
 3. Set TCP Server’s port (default 5760) → Select a drone → Click CONNECT
 
-     ![Untitled 2](https://github.com/user-attachments/assets/b8f1c02a-9acb-44d5-a14c-38a9ac7a2c4e)
+     ![스크린샷 2024-09-11 173158](https://github.com/user-attachments/assets/e60c9b53-b97d-4af6-8849-9f00c270e995)
 
 4. Run Mission Planner
 
